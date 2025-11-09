@@ -27,7 +27,7 @@ import vector1Imageflip from '../assets/vector1flip.png';
 const Banner = () => {
   return (
     
-    <div className='flex flex-col md:flex-row md:justify-between m-6 gap-2'>
+    <div className='flex flex-col md:flex-row md:justify-between m-6 gap-2 '>
         <div className="relative w-95 md:w-180 h-25 md:h-50 rounded-lg shadow-md overflow-hidden 
                  flex flex-col justify-center items-center text-white p-10
                  bg-gradient-to-br from-[#6e37e6] to-[#9f63f2]">

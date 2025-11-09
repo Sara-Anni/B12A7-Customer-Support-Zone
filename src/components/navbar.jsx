@@ -3,13 +3,13 @@ import React from 'react';
 const Navbar = () => {
     return (
 
-        <div className="drawer">
+        <div className="drawer ">
 
             <input id="my-drawer" type="checkbox" className="drawer-toggle" />
 
 
             <div className="drawer-content">
-                <div className="navbar bg-white shadow-sm px-4">
+                <div className="navbar bg-white shadow-sm px-4 max-w-[1200] mx-auto">
                     <div className="flex-1">
 
                         <label htmlFor="my-drawer" className="btn btn-ghost lg:hidden">
